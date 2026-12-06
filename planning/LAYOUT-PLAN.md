@@ -1,7 +1,7 @@
 # Four-round Corne layout plan
 
 **Branch:** `layout-planning-v2`  
-**Status:** Round 2 of 4 — navigation/editing in progress
+**Status:** Round 3 of 4 — Code/symbol review in progress
 
 ## Baseline
 
@@ -14,29 +14,42 @@
 
 Decisions:
 
-- Outer-left thumb: tap toggles Keypad; hold opens Nav.
+- Outer-left thumb: tap toggles Keypad; hold opens Numpad / F-keys.
 - Middle-left thumb: Backspace.
 - Inner-left thumb: tap toggles Code; hold opens Code momentarily.
 - Inner-right thumb: Enter.
 - Middle-right thumb: Space.
-- Outer-right thumb: tap Esc; hold opens Numpad / F-keys.
+- Outer-right thumb: tap Esc; hold opens Nav.
 - The upper-right Base key remains a second Backspace.
 
-## Round 2 — Navigation and editing (in progress)
+## Round 2 — Navigation and editing (complete)
 
-Decided:
+Decisions:
 
-- Nav arrows use physical W/A/S/D: W = Up, A = Left, S = Down, D = Right.
+- Nav is held from the outer-right thumb.
+- W/A/S/D send Up/Left/Down/Right.
+- Q/E send Home/End.
+- R/F send Page Up/Page Down.
+- T sends Delete.
+- Insert is removed from Nav.
 - The old V/B/N/M arrow cluster is removed.
 
-Pending:
+## Round 3 — Code and symbols (in progress)
 
-- Choose placements for Home, End, Page Up, Page Down, Delete, and optionally Insert.
-- Recommended cluster: Q = Home, E = End, R = Page Up, F = Page Down, T = Delete; omit Insert unless it is regularly used.
+Current right-hand symbol families remain grouped:
 
-## Round 3 — Code and symbols
+- U/I = square brackets
+- J/K = parentheses
+- M/Comma = braces
+- O/P = angle brackets
+- Y/H = grave/tilde
+- Period/Slash = underscore/backslash
+- Outer right = pipe
 
-Review brackets, braces, parentheses, slash/backslash, pipe, tilde, grave, underscore, minus, and Bluetooth controls. Optimize for programming without disturbing normal typing.
+Pending decision:
+
+- Code currently duplicates Bluetooth profile controls on Z/X/C/V/B even though a dedicated Bluetooth layer exists.
+- Recommended: replace those duplicates with Undo/Cut/Copy/Paste/Redo while keeping Bluetooth controls only on the Bluetooth layer.
 
 ## Round 4 — Numpad, function keys, and build gate
 
