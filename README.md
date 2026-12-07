@@ -17,6 +17,6 @@ This repository builds the firmware Mark flashes to his wireless Corne. The layo
 
 ## Quick hardware check
 
-On the Advantage2-style Base layer, the middle left thumb sends Backspace and the upper-right key also sends Backspace. From the split outward, the right thumbs are **Enter**, **Space**, and **Keypad** (hold for Numbers/F-keys). Hold the inner left thumb for Code and press U/I for brackets or J/K for parentheses. Check the Corge image on the right display separately.
+On the Advantage2-style Base layer, the top-right key sends `\` (matching the Advantage2 right keywell) and 5 of the 6 thumb keys are pure zero-latency keys: from the split outward, left thumbs are **Code** (hold), **Backspace**, and **Nav / Esc** (hold / tap); right thumbs are **Enter**, **Space** (`KP 0` on Keypad), and **Numbers / F-keys** (hold). Toggle **Keypad** via `Num + X` (tap the outer right thumb to exit), press both Shifts together for **Caps Word**, and hold both outer thumbs (`Nav` + `Num`) for **System / Bluetooth**. Hold the inner left thumb for Code and press U/I for brackets or J/K for parentheses. Check the Corge image on the right display separately.
 
 If results differ, record the repository, run URL, commit, and which UF2 went onto each controller. A ZIP checksum identifies a download. A physical key or screen test confirms what the keyboard is doing.
